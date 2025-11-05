@@ -936,6 +936,12 @@ img {
     font-size: var(--h1-font-size);
 }
 
+.work__icon{
+    color: var(--first-color);
+    font-size: 20px;
+    align-content: center;
+}
+
 .work__line{
     width: 4px;
     height: 100%;
@@ -1238,6 +1244,10 @@ img {
         grid-template-columns: repeat(1, 180px);
         justify-content: center;
     }
+
+    .work__icon{
+        font-size: 18px;
+    }
 }
 
 /* For medium devices */
@@ -1273,6 +1283,9 @@ img {
         width: 330px;
         justify-self: center;
     }
+    .work__icon{
+        font-size: 22px;
+    }
 
     .contact__card{
         grid-template-columns: repeat(2, 192px);
@@ -1300,6 +1313,9 @@ img {
         left: 0;
         right: 0;
         margin-inline: auto;
+    }
+    .work__icon{
+        font-size: 28px;
     }
 
     .value__container,
@@ -1471,6 +1487,9 @@ img {
     }
     .work__subtitle, .work__description{
         font-size: var(--h3-font-size);
+    }
+    .work__icon{
+        font-size: 40px;
     }
 
     .testimonials__container{
